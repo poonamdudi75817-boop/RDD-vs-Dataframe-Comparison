@@ -1,0 +1,10 @@
+RDD/DataFrame Benchmarking Logs
+--------------------------------
+Without Cache: 2.2246 seconds
+With Cache: 0.5202 seconds
+After Partitioning: 0.8119 seconds
+2 Partitions: 0.5997 seconds
+4 Partitions: 0.6496 seconds
+8 Partitions: 0.7300 seconds
+RDD Partitions: 2
+DataFrame Partitions: 2
